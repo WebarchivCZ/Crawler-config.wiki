@@ -11,7 +11,7 @@
 <h2>3. Práca v terminály</h2>
 <br>
 <h3>1. nahoď si pracovné prostredie via</h3>
- <pre>screen -r 
+ <pre>screen -r <br>
       cd /opt/heritrix/jobs/Crawler-config/Monthly-crawls/2017</pre>
 <br>
 <h3>2. Utvorenie seeds-YYYY-MM-varianty-varianty.txt</h3>
@@ -21,7 +21,7 @@ Spolu so seederom sa vygenerujú príslušné semienka a zavedú sa do prísluš
 ŠPECIALITKA: Plus semienka pre <b>cuni</b> a <b>no contracts</b>>> http://intranet.webarchiv.cz/seeds/no_contracts.php, su s príponou <b>NoContracts (je to V-NC)</b>
 Cuni su vo vonkajšom adresári a vedľa - crawler beans. Pevne zadefinovaný odkaz na nich v beans.cxml</pre>
 
-Alebo seedy ho od seba: <pre>scp seeds-2017-07* heritrix@10.10.0.201:/opt/heritrix/jobs/Crawler-config/Monthly-crawls/2017 </pre>
+Alebo seedy hod hore od seba: <pre>scp seeds-2017-07* heritrix@10.10.0.201:/opt/heritrix/jobs/Crawler-config/Monthly-crawls/2017 </pre>
 <br>
 <h3>3. Zlúčenie seedov</h3>
 Deje sa cez zložku <b>jobs</b> v koreni všetkých heritrixov a via jobs do crawler config.
