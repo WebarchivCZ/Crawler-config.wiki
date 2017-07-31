@@ -37,7 +37,7 @@ $ -u -nique sa dela vo vimu :  sort u a idealne skontrolovat data, veci co zacin
 
 ak je problem s windowsovskymi znakmi treba nato substitute regexom vo vim-e:
 
-<pre>:%s/<Ctrl-V><Ctrl-M>/\r/g</pre>
+<pre>:%s/ Ctrl -V Ctrl-M>/\r/g</pre>
 pricom dolezite je robit speci znak cez ctrl-m/v
 <br>
 <h3>4. Ocheckovat commit na minulom mesiaci</h3>
