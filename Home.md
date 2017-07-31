@@ -34,6 +34,11 @@ $ sort 2017/seeds-2017-03-* seeds-CUNI.txt seeds-oneshot.cz > seeds.txt<br>
 <br>
 $ -u -nique sa dela vo vimu :  sort u a idealne skontrolovat data, veci co zacinaju na http, a rozne slashe na zaciatku upravit, a poznamenta kuratorkam
 <br></pre>
+
+ak je problem s windowsovskymi znakmi treba nato substitute regexom vo vim-e:
+
+<pre>:%s/<Ctrl-V><Ctrl-M>/\r/g</pre>
+pricom dolezite je robit speci znak cez ctrl-m/v
 <br>
 <h3>4. Ocheckovat commit na minulom mesiaci</h3>
 
